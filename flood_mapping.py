@@ -59,7 +59,7 @@ AOI_COORDS = [
 
 PRE_FLOOD_DATE  = "2026-06-02"
 POST_FLOOD_DATE = "2026-06-14"
-DATE_WINDOW     = 6       # +/- days to search for imagery around each target date
+DATE_WINDOW     = 1       # +/- days to search for imagery around each target date
 
 FLOOD_DB_THRESH = -3.0    # VV drop (dB) below which pixel is classified flooded
 SPECKLE_RADIUS  = 30      # focal-mean kernel radius in metres
